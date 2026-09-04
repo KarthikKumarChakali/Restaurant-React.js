@@ -1,0 +1,70 @@
+#frame{
+    margin-left: 80px;
+     /* Animation */
+    animation: fadeIn 0.8s ease-in forwards;
+    opacity: 0; /* Start hidden */
+    width: 95%;
+}
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+#four
+{
+width: 90%;
+height: 220px;
+margin-left: 80px;
+margin-top:-3px;
+background-color: black;
+border-top: 2px solid white;
+ /* Animation */
+    animation: fadeIn 2.7s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+#four>h1,h2,h3,h4,h5
+{
+    font-size: 15px;
+    font-weight:400;
+    color: white;
+}
+#four>h1
+{
+    margin-left: 150px;
+    margin-top: 50px;
+}
+#four>h2{
+      margin-left: 150px;
+}
+#four>h3{
+      margin-left: 600px;
+       margin-top: -55px;
+}
+#four>h4{
+    margin-top: 15px;
+      margin-left: 600px;
+}
+#four>h5{
+      margin-left: 1100px;
+      margin-top: -65px;
+}
+#foot{
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    display: flex;
+    margin-left: 1170px;
+    margin-top: -150px;
+    /* Animation */
+    animation: fadeIn 3.7s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+#p1{
+    color: white;
+    /* Animation */
+    animation: fadeIn 3.7s ease-in forwards;
+    opacity: 0; /* Start hidden */
+    margin-top: 50px;
+    margin-left: 580px;
+}
+

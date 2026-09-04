@@ -1,0 +1,181 @@
+#container{
+    width: 70%;
+    height:80%;
+    box-shadow: 0px 0px 15px black;
+ background-image: 
+    url("https://media.istockphoto.com/id/2167362838/photo/top-view-autumn-background-with-pumpkins-leaf-shaped-plate-with-nuts-acorns-candle-with-pine.jpg?s=1024x1024&w=is&k=20&c=f3YOr_2f1PrnbrDk-S3T_OHd4Dhd8581YS38-52poOk=");    
+    background-repeat: no-repeat;
+    background-size:cover;
+    position: absolute;
+    top:170px;
+    left: 220px;
+}
+#container2{
+    width:80%;
+    height: 80%;
+    background-color:white;
+    position: absolute;
+    top:60px;
+    left:110px;
+    border-radius:40px;
+    box-shadow:0px 0px 15px black;
+}
+#left{
+    width:50%;
+    height: 100%;
+    background-image: linear-gradient(to right, rgb(17, 18, 17),rgb(8, 8, 8));
+    border-radius: 0px 170px 100px 0px;
+}
+#left>h1{
+    color: whitesmoke;
+    font-size: 40px;
+    font-weight: 600;
+    position: absolute;
+    top:150px;
+}
+#left>h5{
+    color: whitesmoke;
+    font-size: 15px;
+    font-weight: 300;
+    position: absolute;
+    top:220px;
+    left: 80px ;
+}
+#h52{
+    color: whitesmoke;
+    font-size: 15px;
+    font-weight: 300;
+    position: absolute;
+    top:250px;
+    left: 180px ;
+}
+#but1{
+    width:130px;
+    height: 35px;
+    border: 2px solid white;
+    border-radius: 5px;
+    background-color: transparent;
+    position: absolute;
+    top:300px;
+    left: 140px ;
+    color:whitesmoke;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+#but1:hover{
+    background-color:white;
+    color: black;
+}
+form{
+    position: absolute;
+    top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+#top{
+    position: absolute;
+    top:60px;
+    color:black;
+    left:430px;
+    font-size:35px;
+}
+#top1{
+    position: absolute;
+    top:170px;
+    color:rgb(98, 96, 96);
+    left:520px;
+    font-size:15px;
+}
+form{
+    position: absolute;
+    top:220px;
+    left: 505px;
+}
+#name{
+    width:250px;
+    height:15px;
+    border: none;
+    background-color:rgb(221, 219, 219);
+    border-radius: 5px;
+    outline: none;
+    margin-bottom: 13px;
+    margin-top:20px;
+    margin-left: -10px;
+    padding: 10px;
+}
+#name::placeholder{
+    color:rgb(59, 58, 58);
+    padding:5px;
+}
+#email{
+    width:250px;
+    height:15px;
+    border: none;
+    background-color:rgb(221, 219, 219);
+    border-radius: 5px;
+    outline: none;
+    margin-bottom: -730px;
+        padding: 10px;
+        position: relative;
+        top: -300px;
+        left: 70px;
+        
+
+}
+#email::placeholder{
+    color:rgb(59, 58, 58);
+    padding:5px;
+}
+#password{
+    width:250px;
+    height:15px;
+    border: none;
+    background-color:rgb(221, 219, 219);
+    border-radius: 5px;
+    outline: none;
+    margin-left: -10px;
+    margin-top: 345px;
+        padding: 10px;
+
+}
+#password::placeholder{
+    color:rgb(59, 58, 58);
+    padding:5px;
+}
+#but{
+   text-decoration: none;
+   width: 100px;
+   height: 30px;
+   background-color: red;
+   border: none;
+   border-radius: 5px;
+   color: white;
+   font-size: 15px;
+   position: absolute;
+   left:70px;
+   top:170px;
+   cursor: pointer;
+}
+#but:hover{
+    background-color: brown;
+}
+form>div{
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    top:-80px;
+    left: 20px;
+}
+#i1{
+    width: 50%;
+}
+#i2{
+    width: 50%;
+}
+#i3{
+    width: 50%;
+}
+#i4{
+    width: 50%;
+}

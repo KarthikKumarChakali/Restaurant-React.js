@@ -1,0 +1,230 @@
+#tableback {
+  background-color: black;
+  width: 90%;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  box-sizing: border-box;
+  margin-left: 80px;
+   /* Animation */
+    animation: fadeIn 1.3s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+#tableback h1 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  color: white;
+  margin: 0;
+  text-align: center;
+  margin-top: -80px;
+}
+#tableback>div>p{
+    color: white;
+}
+#label{
+    color: white;
+}
+#f{
+    margin-top: 220px;
+    position: relative;
+    left: -200px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#f>label{
+    font-size: 17px;
+    font-weight: 350;
+}
+.opt{
+    width: 250px;
+    height:35px;
+    background-color: black;
+    color: white;
+    font-size: 17px;
+    font-weight: 300;
+     border: 0.5px solid white;
+}
+#d{
+    margin-top: 220px;
+    margin-left: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#d>label{
+    font-size: 17px;
+    font-weight: 350;
+}
+#d>input{
+     width: 250px;
+    height:35px;
+    background-color: black;
+    color: rgb(249, 246, 246);
+    font-size: 17px;
+    font-weight: 300;
+     border: 0.5px solid white;
+}
+#d>input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+#time{
+    margin-top: 220px;
+    margin-left: 325px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#time>label{
+    font-size: 17px;
+    font-weight: 350;
+}
+#time>input{
+    width: 250px;
+    height: 35px;
+    background-color: black;
+    color: white;
+     border: 0.5px solid white;
+}
+#time>input[type="time"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+  cursor: pointer;
+}
+#table{
+    margin-top: -115px;
+    margin-left: 630px;
+    width: 120px;
+    height: 35px;
+    border: 2px solid white;
+    background-color: black;
+    color: white;
+    font-size: 15px;
+}
+#fiximg{
+    background-image: url("https://static.wixstatic.com/media/0b340f_78ad19e599d642a28de7ce823686cbc6~mv2.jpg/v1/fill/w_2013,h_1369,al_c,q_90,usm_0.66_1.00_0.01,enc_avif,quality_auto/0b340f_78ad19e599d642a28de7ce823686cbc6~mv2.jpg");
+    width: 90%;
+    height:600px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: 80px;
+    background-attachment: fixed;
+     /* Animation */
+    animation: fadeIn 2.3s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+.feed{
+    background-color: black;
+    width: 90%;
+    height: 550px;
+    margin-left: 80px;
+    display: flex;
+     /* Animation */
+    animation: fadeIn 3.3s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+#left>h1{
+   position: relative;
+   top: 100px;
+   left: 200px;
+}
+#left>p{
+    color: white;
+    position: relative;
+    left: 310px;
+    top: 100px;
+}
+#left>h5{
+    position: relative;
+    top: 80px;
+    left: 290px;
+}
+#left>a>img{
+    width: 30px;
+    position: relative;
+    left: 320px;
+    top: 80px;
+}
+.right{
+    position: relative;
+    color: white;
+    top: -100px;
+}
+#first{
+   margin-top: 70px;
+   margin-left: -100px;
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+}
+#first>label,#second>label,#three>label,#four>label{
+    font-size: 17px;
+
+}
+#first>input,#second>input,#three>input,#four>input{
+    width: 200px;
+    height: 30px;
+    color: white;
+    background-color: transparent;
+    border: 0px;
+    border-bottom: 1px solid white;
+}
+#second{
+    margin-top: 70px;
+    margin-left: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#three{
+     margin-top: 200px;
+   margin-left: -100px;
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+}
+#four{
+     margin-top: 200px;
+    margin-left: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#five{
+    margin-top: 320px;
+   margin-left: -100px;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+#five>input{
+    width:500px;
+    height: 40px;
+    background-color: transparent;
+    color: white;
+    background-color: transparent;
+    border: 0px;
+    border-bottom: 1px solid white;
+}
+form>input{
+    margin-top: 350px;
+    margin-left:-80px;
+    width: 510px;
+    height: 40px;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    cursor: pointer;
+}
+form>input:hover{
+    background-color: aliceblue;
+    color: black;
+}

@@ -1,0 +1,144 @@
+
+#one{
+    background-image: url("src/webpage/one.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 90%;
+    height:400px;
+     margin-left: 80px;
+    z-index: 0;
+    background-attachment: fixed;
+     /* Animation */
+    animation: fadeIn 1s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+ #two {
+    width: 90%;
+    height: 350px;
+    margin-left: 80px;
+    background-color: black;
+    border-top: 2px solid white;
+    border-bottom: 2px solid white;
+
+    /* Animation */
+    animation: fadeIn 0.3s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+#two>h3{
+    color: white;
+    font-size: 30px;
+    font-weight: 400;
+    margin-left: 600px;
+    margin-top: 100px;
+    margin-bottom: 70px;
+}
+#two>p{
+    color: white;
+    margin-left: 450px;
+}
+#two>p1{
+    color: white;
+    margin-left:420px;
+}
+#three
+{
+width: 90%;
+height: 350px;
+margin-left: 80px;
+background-color: black;
+border-top: 2px solid white;
+border-bottom: 2px solid white;
+ /* Animation */
+    animation: fadeIn 2s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+#three>h3{
+    color: white;
+    font-size: 30px;
+    font-weight: 400;
+    margin-left: 580px;
+    margin-top: 100px;
+    margin-bottom: 70px;
+}
+#three>p{
+    color: white;
+    margin-left: 330px;
+}
+ #img {
+    background-image: url("src/webpage/middle.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    width: 90%;              
+    margin: 0 auto;          /* Centers the image */
+    height: 450px;
+    z-index: 10;
+     /* Animation */
+    animation: fadeIn 2.5s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+#four
+{
+width: 90%;
+height: 220px;
+margin-left: 75px;
+background-color: black;
+border-top: 2px solid white;
+border-bottom: 2px solid white;
+ /* Animation */
+    animation: fadeIn 3.7s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+#four>h1,h2,h3,h4,h5
+{
+    font-size: 15px;
+    font-weight:400;
+    color: white;
+}
+#four>h1
+{
+    margin-left: 150px;
+    margin-top: 50px;
+}
+#four>h2{
+      margin-left: 150px;
+}
+#four>h3{
+      margin-left: 600px;
+       margin-top: -55px;
+}
+#four>h4{
+    margin-top: 15px;
+      margin-left: 600px;
+}
+#four>h5{
+      margin-left: 1100px;
+      margin-top: -65px;
+}
+#foot{
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+    display: flex;
+    margin-left: 1170px;
+    margin-top: -150px;
+    /* Animation */
+    animation: fadeIn 3.7s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+#p1{
+    color: white;
+    /* Animation */
+    animation: fadeIn 3.7s ease-in forwards;
+    opacity: 0; /* Start hidden */
+    margin-top: 90px;
+    margin-left: 580px;
+}
+
