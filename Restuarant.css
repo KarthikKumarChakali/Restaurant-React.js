@@ -1,0 +1,141 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Epunda+Slab:ital,wght@0,300..900;1,300..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Pacifico&display=swap');
+*{
+font-family: "Josefin Sans", sans-serif;
+}
+body{
+    background-image: linear-gradient( rgba(51, 48, 48, 0.442), 
+      rgba(14, 14, 14, 0.266)
+),
+    url("https://media-cdn.grubhub.com/image/upload/d_search:browse-images:default.jpg/w_1200,q_auto,fl_lossy,dpr_auto,c_fill,f_auto,h_800,g_auto/jucgrba6t2xydgwtggsn");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height:auto;
+    background-attachment: fixed;
+    width: auto;
+
+}
+#nav{
+    margin-top: 60px;
+    margin-left: 80px;
+    width: 90%;
+    height: 90px;
+    /* box-shadow: 0px 0px 8px 0px black; */
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.a>a{
+    text-decoration: none;
+    color:white;
+    font-size: 30px;
+    margin-left: 130px;
+}
+#nav2{
+    /* background-color: aqua; */
+    width: 55%;
+    display: flex;
+    justify-content: space-evenly;
+}
+#nav2>a{
+    text-decoration: none;
+    color:white;
+    font-size: 18px;
+}
+.cart{
+    width: 25px;
+    height: 25px;
+    cursor: pointer;
+}
+.sidenav{
+    width: 350px;
+    height:500px;
+    background-color: black;
+    margin-left: 80px;
+    /* Animation */
+    animation: fadeIn 0.5s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+.side
+{
+    color: aliceblue;
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: -400px;
+    margin-left: 185px;
+    /* Animation */
+    animation: fadeIn 0.5s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+.p1{
+    color: aliceblue;
+    margin-top: 100px;
+    margin-left: 100px;
+    font-size: 14px;
+    font-weight: 700;
+    /* Animation */
+    animation: fadeIn 0.5s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+.p1>:last-child
+{
+    margin-left: 60px;
+}
+.button{
+    width: 120px;
+    height: 40px;
+    color: aliceblue;
+    background-color: transparent;
+    border: 2px solid white;
+    font-size: 15px;
+    margin-top: 70px;
+    cursor: pointer;
+    position: relative;
+    left: 27px;
+}
+.p1>button:hover
+{
+    color: black;
+    background-color: aliceblue;
+}
+.footer{
+    background-color: black;
+    color:white;
+    width: 90%;
+    height: 220px;
+    margin-top: 415px;
+   margin-left: 75px;
+   display: flex;
+}
+.footer>div
+{
+    font-size: 15px;
+    font-weight:400;
+    /* Animation */
+    animation: fadeIn 2.5s ease-in forwards;
+    opacity: 0; /* Start hidden */
+}
+.div0{
+    margin-left: 150px;
+    margin-top: 50px;
+}
+.div1{
+    margin-left: 300px;
+    margin-top: 50px;
+}
+.div2{
+    margin-left: 350px;
+    margin-top: 50px;
+}
+.end{
+    color: white;
+    margin-top: -30px;
+    margin-left: 580px;
+
+}
